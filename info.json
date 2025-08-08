@@ -1,0 +1,8 @@
+{
+  "name": "BalanceAmmoDamage",
+  "version": "0.0.0",
+  "title": "Balance Ammo Damage",
+  "author": "Stargateur",
+  "description": "Remove all turret attack modifiers from technologies and apply them to ammo damage modifiers instead.",
+  "factorio_version": "2.0"
+}
